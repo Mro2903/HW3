@@ -19,16 +19,16 @@ public class A {
 
 	private static void setTheBs(B b1, B b2, B b3, B b4) {
 		int k = 5;
-		b1.setI(k); // replace
+		b1.setI(B.I); // replace
 		for (int j = 0; j < 11; j++) {
 			if (j > b1.getI()
 					&& (j == 2 || j == 3 || j == 5 || j == 7)) {
-				b2.setI(B.I); // replace
+				b2.setI(j); // replace
 				break;
 			}
 		}
 		A a = new A();
-		b3.setI(j); // replace
+		b3.setI(k); // replace
 		a.instanceSetTheBs(b1, b3, b4, k);
 	}
 

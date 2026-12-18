@@ -6,7 +6,7 @@ package il.ac.tau.cs.software1.riddle.c;
  */
 public class A {
 	
-	private int k = 1;
+	private static int k = 1;
 	private int l;
 	
 	public A(int l) {
@@ -21,7 +21,7 @@ public class A {
 		return l;
 	}
 
-	public int getFirst() {
+	public static int getFirst() {
 		System.out.println("001");
 		return 1;
 	}
@@ -31,32 +31,32 @@ public class A {
 		return -10;
 	}
 
-	private static double getSecond() {
+	public static int getSecond() {
 		System.out.println("003");
 		return 1;
 	}
 	
-	public static int getSecond(int i) {
+	public int getSecond(int i) {
 		System.out.println("004");
 		return l+i;
 	}
 
-	public int getThird() {
+	public int getThird(int i) {
 		System.out.println("005");
 		return l;
 	}
 
-	public short getThird(int i) {
+	public static int getThird() {
 		System.out.println("006");
 		return k;
 	}
 	
-	private static int getForth() {
+	public int getForth() {
 		System.out.println("007");
 		return getForth(0);
 	}
 	
-	public static int getForth(int i) {
+	public int getForth(int i) {
 		System.out.println("008");
 		return l+i;
 	}
